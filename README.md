@@ -1,16 +1,22 @@
-## Hi there 👋
+## hi, raika here! 👋
 
-<!--
-**raikarc/raikarc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+cs @ uw, minoring in math + history · she/her
 
-Here are some ideas to get you started:
+- 🔭 ml developer & analyst at TCA, currently on an AI Factory project with Liberty Global
+- 🌱 starting a research project next quarter... lab tbd, stay tuned 👀
+- 🧠 soft spot for computational theory (complexity + networks are up next for my coursework)
+- ☁️ previously: SDE intern @ AWS, Identity & Access Management (Sign-In team)
+- 🏆 won some hackathons:
+  - [pollensight](https://github.com/b-ananya/pollensight): 2nd @ DubHacks 2026 (in largest track)
+  - [uw-safety-map](https://github.com/raikarc/uw-safety-map): 1st @ AWS ReachBack Kiro Hackathon
+- 🎟️ way back when: built an event check-in app + CMS features at Uttoron, and automated billing at Inclusive Tech of WA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<details>
+<summary>📚 coursework</summary>
+
+systems · data structures · discrete math · oop · linear algebra · calc 3 · probability & stats
+
+</details>
+
+💬 always down to chat about research or cool projects, so reach out!  
+📫 raikarc@cs.washington.edu
