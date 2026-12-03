@@ -4,8 +4,8 @@ cs @ uw, minoring in math + history · she/her
 
 - 🔭 ml developer & analyst at Tech Consulting Assoc @ UW, currently on an AI Factory project with Liberty Global
 - 🌱 starting a research project next quarter... lab tbd, stay tuned 👀
-- 🧠 soft spot for computational theory (complexity + networks are up next for my coursework)
 - ☁️ previously: SDE intern @ AWS, Identity & Access Management (Sign-In team)
+- 🧠 soft spot for computational theory (complexity + networks are up next for my coursework)
 - 🏆 won some hackathons:
   - [pollensight](https://github.com/b-ananya/pollensight): 2nd @ DubHacks 2026 (in largest track)
   - [uw-safety-map](https://github.com/raikarc/uw-safety-map): 1st @ AWS ReachBack Kiro Hackathon
