@@ -2,7 +2,7 @@
 
 cs @ uw, minoring in math + history · she/her
 
-- 🔭 ml developer & analyst at TCA, currently on an AI Factory project with Liberty Global
+- 🔭 ml developer & analyst at Tech Consulting Assoc @ UW, currently on an AI Factory project with Liberty Global
 - 🌱 starting a research project next quarter... lab tbd, stay tuned 👀
 - 🧠 soft spot for computational theory (complexity + networks are up next for my coursework)
 - ☁️ previously: SDE intern @ AWS, Identity & Access Management (Sign-In team)
